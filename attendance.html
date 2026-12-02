@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management System</title>
+    <link rel="stylesheet" href="attendance.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Attendance Management System</h1>
+        <p>Manage and track student attendance</p>
+
+        <label for="date">Select Date:</label>
+        <input type="date" id="date">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>USN</th>
+                    <th>Student Name</th>
+                    <th>Attendance</th>
+                </tr>
+            </thead>
+            <tbody id="studentList"></tbody>
+        </table>
+
+        <button onclick="saveAttendance()">Save Attendance</button>
+
+        <h2>Attendance Summary</h2>
+        <div id="summary">
+            <p>Present: <span id="present">0</span></p>
+            <p>Absent: <span id="absent">0</span></p>
+            <p>Late: <span id="late">0</span></p>
+            <p>Attendance: <span id="percentage">0%</span></p>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="attendance.js"></script>
+</body>
+</html>
